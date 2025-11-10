@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CDCFIB Practice Portal – Exam</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="exam-topbar">
+    <a href="index.html" class="brand" id="brand">CDCFIB Practice Portal</a>
+    <div class="exam-info">
+      <div class="exam-meta">
+        <span id="userNameTop"></span>
+        <span id="categoryName" style="margin-left:0.5rem;font-weight:600"></span>
+      </div>
+      <div class="exam-meta-right">
+        <div id="progressText" aria-live="polite"></div>
+        <span id="timer">60:00</span>
+        <button id="logoutBtn" class="btn">Logout</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container exam-container">
+    <div id="questionBox" class="question-box">
+      <!-- Question will be injected here -->
+    </div>
+
+    <div class="exam-controls">
+      <button id="prevBtn" class="btn" disabled>Previous</button>
+      <button id="nextBtn" class="btn">Next</button>
+      <button id="submitBtn" class="btn primary">Submit</button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; Powered by: Alkasim Umar 08035209936 </p>
+            <p>All rights reserved.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
